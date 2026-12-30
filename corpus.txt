@@ -1,0 +1,13 @@
+The station keeps a paper log by the window.
+Every dawn a pilot reads the wind and writes the numbers down.
+A red light means wait. A green light means go.
+At noon the lamp above the gate is green. The crew opens the gate.
+The river is calm and the wind is low. The pilot calls the station.
+At dusk the sky goes dark. The crew closes the gate.
+In the morning the pilot reads the log and starts the engine.
+The wind is low. The river is calm. A green light means go.
+Radio check. The gate is open. The lamp is green.
+Radio check. The gate is closed. The lamp is red.
+Radio check. The pilot reports a low wind at the river.
+Radio check. The station reports a red light at the gate.
+Radio check. The crew waits for a green light at dawn.
